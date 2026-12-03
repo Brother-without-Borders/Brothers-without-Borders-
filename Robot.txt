@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brother-without-borders.github.io/Brothers-without-Borders-/sitemap.xml
